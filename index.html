@@ -297,6 +297,21 @@ svg.dim .edge.on{opacity:.95;stroke-width:1.6} svg.dim .node.on{opacity:1}
 .rank .rn .i{display:block;margin:0;font-family:var(--f-mono);font-weight:400;font-size:11px;color:var(--muted)}
 .rank .bar{height:6px;background:var(--accent-soft);border-radius:3px;overflow:hidden}.rank .bar i{display:block;height:100%;background:var(--accent)}
 .rank .rc{font-family:var(--f-mono);font-size:13px;text-align:right;font-variant-numeric:tabular-nums}
+ /* impact (OpenAlex) */
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:12px;margin-top:22px}
+.kpi{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.kpi b{display:block;font-family:var(--f-display);font-weight:700;font-size:28px;line-height:1.1;font-variant-numeric:tabular-nums}
+.kpi span{font-family:var(--f-mono);font-size:11.5px;color:var(--muted)}
+#oa-years{display:block;width:100%;height:auto;max-width:760px}
+#oa-years .bar{fill:var(--accent)}#oa-years .bar.part{fill:var(--accent);fill-opacity:.4}
+#oa-years text{font-family:var(--f-mono);font-size:10px;fill:var(--muted);text-anchor:middle}
+#oa-years .v{fill:var(--ink)}#oa-years line{stroke:var(--line)}
+.rank.w li{grid-template-columns:minmax(0,1.5fr) minmax(40px,1fr) 34px}
+.oa-top{list-style:none;margin:10px 0 0;padding:0;border-top:1px solid var(--line)}
+.oa-top li{display:grid;grid-template-columns:minmax(0,1fr) 44px;gap:12px;padding:9px 4px;border-bottom:1px solid var(--line)}
+.oa-top a{font-family:var(--f-display);font-weight:600;font-size:14.5px;line-height:1.35}
+.oa-top .i{display:block;font-family:var(--f-mono);font-size:11px;color:var(--muted)}
+.oa-top .rc{font-family:var(--f-mono);font-size:13px;text-align:right}
 .hl{fill:var(--accent);fill-opacity:.3;stroke:var(--accent);stroke-width:.8}
 .hb{fill:var(--warm);fill-opacity:.22;stroke:var(--warm);stroke-width:.8}
 .ring{fill:none;stroke:var(--accent);stroke-width:1.4}
@@ -383,6 +398,7 @@ svg.dim .edge.on{opacity:.95;stroke-width:1.6} svg.dim .node.on{opacity:1}
       <a href="#linhas"><span class="pt">Linhas</span><span class="en">Themes</span></a>
       <a href="#projetos"><span class="pt">Projetos</span><span class="en">Projects</span></a>
       <a href="#rede"><span class="pt">Rede de coautores</span><span class="en">Co-authors</span></a>
+      <a href="#impacto" id="nav-impacto" hidden><span class="pt">Impacto</span><span class="en">Impact</span></a>
       <a href="#publicacoes"><span class="pt">Publicações</span><span class="en">Publications</span></a>
       <a href="#orientacoes"><span class="pt">Orientações</span><span class="en">Supervision</span></a>
     </nav>
@@ -453,7 +469,25 @@ svg.dim .edge.on{opacity:.95;stroke-width:1.6} svg.dim .node.on{opacity:1}
     </figure>
     <h3 class="nh" id="pl-h" aria-live="polite"></h3>
     <ul class="rank" id="pl-c"></ul>
-    <p class="cap"><span class="pt">Contagem sobre os 38 artigos em periódicos do Lattes; a rede reúne os coautores com dois ou mais artigos em comum.</span><span class="en">Counted over the 38 journal articles in the Lattes CV; the network gathers co-authors with two or more articles in common.</span></p>
+    <p class="cap" id="net-cap"><span class="pt">Contagem sobre os 38 artigos em periódicos do Lattes; a rede reúne os coautores com dois ou mais artigos em comum.</span><span class="en">Counted over the 38 journal articles in the Lattes CV; the network gathers co-authors with two or more articles in common.</span></p>
+  </div>
+</section>
+
+<section id="impacto" class="subsec" hidden>
+  <div class="wrap">
+    <h3 class="subh"><span class="pt">Impacto e citações</span><span class="en">Impact and citations</span></h3>
+    <p class="sub"><span class="pt">Indicadores do meu perfil no <a href="https://openalex.org/authors/A5076449646" target="_blank" rel="noopener">OpenAlex</a>, uma base aberta de pesquisa. Os números são atualizados automaticamente todo mês e diferem dos do Scopus e do Google Scholar, que cobrem fontes diferentes.</span><span class="en">Indicators from my <a href="https://openalex.org/authors/A5076449646" target="_blank" rel="noopener">OpenAlex</a> profile, an open research database. The numbers update automatically every month and differ from Scopus and Google Scholar, which cover different sources.</span></p>
+    <div class="kpis" id="oa-kpis"></div>
+    <h3 class="nh"><span class="pt">Citações por ano</span><span class="en">Citations per year</span></h3>
+    <figure class="mapfig"><svg id="oa-years" role="img" aria-label="Citações por ano"></svg></figure>
+    <h3 class="nh"><span class="pt">Trabalhos mais citados</span><span class="en">Most cited works</span></h3>
+    <ul class="oa-top" id="oa-top"></ul>
+    <h3 class="nh"><span class="pt">Quem me cita</span><span class="en">Who cites me</span></h3>
+    <p class="sub"><span class="pt">Trabalhos que citam algum dos meus, sem contar autocitações; cada trabalho conta uma vez por país, instituição ou autor. Coautores aparecem marcados, porque parte das citações vem de quem trabalha comigo.</span><span class="en">Works that cite any of mine, excluding self-citations; each work counts once per country, institution or author. Co-authors are marked, since part of the citations come from people who work with me.</span></p>
+    <h3 class="nh" id="oa-h-c"></h3><ul class="rank w" id="oa-c"></ul>
+    <h3 class="nh" id="oa-h-i"></h3><ul class="rank w" id="oa-i"></ul>
+    <h3 class="nh" id="oa-h-a"></h3><ul class="rank w" id="oa-a"></ul>
+    <p class="cap" id="oa-cap"></p>
   </div>
 </section>
 
@@ -870,6 +904,7 @@ Perda = \(16 / 1600 = 0{,}01 = 99\%\)</p>
       </div>
       <ul class="profiles">
         <li><a href="https://orcid.org/0000-0001-5018-2613" target="_blank" rel="noopener">ORCID</a><span>0000-0001-5018-2613</span></li>
+        <li><a href="https://openalex.org/authors/A5076449646" target="_blank" rel="noopener">OpenAlex</a><span>A5076449646</span></li>
         <li><a href="https://scholar.google.com/citations?user=0dNi5aQAAAAJ" target="_blank" rel="noopener">Google Scholar</a></li>
         <li><a href="http://lattes.cnpq.br/5440773107691592" target="_blank" rel="noopener">Currículo Lattes</a></li>
         <li><a href="https://www.researchgate.net/profile/Marcos-Belancon-2" target="_blank" rel="noopener">ResearchGate</a></li>
@@ -1089,7 +1124,7 @@ Perda = \(16 / 1600 = 0{,}01 = 99\%\)</p>
     root.setAttribute("data-lang",l);root.setAttribute("lang",l==="pt"?"pt-BR":"en");
     document.getElementById("lang-toggle").textContent=l==="pt"?"EN":"PT";
     try{localStorage.setItem("mpb-lang",l)}catch(e){}
-    renderChips();renderPubs();renderKW();drawNet();
+    renderChips();renderPubs();renderKW();drawNet();drawImpact();
   }
   document.getElementById("lang-toggle").addEventListener("click",function(){setLang(lang()==="pt"?"en":"pt")});
   document.getElementById("chips").addEventListener("click",function(e){
@@ -1168,11 +1203,11 @@ Perda = \(16 / 1600 = 0{,}01 = 99\%\)</p>
   var INST={mga:"UEM · Maringá",med:"UTFPR · Medianeira",pb:"UTFPR · Pato Branco",sa:"UFABC · Santo André",ddos:"UEMS · Dourados",sc:"USP · São Carlos",cm:"UTFPR · Campo Mourão",tol:"UTFPR · Toledo",
             logan:"Utah State University · Logan",van:"NRC Canada · Vancouver",orl:"CEMHTI–CNRS · Orléans",lju:"Univ. Ljubljana"};
   var NET={"W":860,"H":790,"me":[430,385,50.5],"nodes":[["L. C. Malacarne",15,"uem",31.8,408.2,275.2],["N. G. C. Astrath",14,"uem",30.7,312,382.8],["M. L. Baesso",13,"uem",29.6,338.6,468.7],["V. S. Zanuto",11,"uem",27.2,520.6,289],["L. S. Herculano",10,"utf",25.9,318.1,304.2],["M. Sandrini",9,"utf",24.6,574.5,405.8],["G. V. B. Lukasievicz",7,"utf",21.7,411,549.9],["R. F. Muniz",7,"uem",21.7,534.6,513.9],["O. A. Capeloto",5,"uem",18.3,526.7,221.5],["J. D. Marconi",5,"br",18.3,606.6,314.9],["A. N. Medina",4,"uem",16.4,236,470.5],["J. H. Rohling",4,"uem",16.4,508.4,582],["R. S. Mendes",4,"uem",16.4,434.1,173],["R. Valcarenghi",3,"utf",14.2,677.5,369.4],["M. M. Taniguchi",3,"utf",14.2,648,503.3],["A. P. Simon",3,"utf",14.2,599.9,565.8],["E. Sehn",3,"utf",14.2,406.9,631.9],["G. A. S. Flizikowski",3,"uem",14.2,211.6,267.4],["V. G. Camargo",3,"uem",14.2,327.3,159.3],["S. E. Bialkowski",3,"ext",14.2,316.2,605.4],["J. Shen",3,"ext",14.2,182.9,363.1],["M. Allix",2,"ext",11.6,728.2,417.3],["E. Veron",2,"ext",11.6,704.2,263.2],["M. Vigier",2,"ext",11.6,649.8,180.8],["T. Požar",2,"ext",11.6,264,135.1],["B. S. Greatti",2,"uem",11.6,719.8,462.7],["M. S. Gibin",2,"uem",11.6,478.1,88.9],["F. Sato",2,"uem",11.6,380.1,89.2],["B. Anghinoni",2,"uem",11.6,176.6,545.7],["P. R. B. Pedreira",2,"uem",11.6,139.1,458.1],["R. D. Bini",2,"utf",11.6,571.3,120.4],["A. S. Torquato",2,"utf",11.6,130,382.8],["E. L. Savi",2,"utf",11.6,197.5,195.4],["R. Schneider",2,"utf",11.6,679.7,551.3],["G. J. Schiavon",2,"utf",11.6,138.2,315.3],["L. A. O. Nunes",2,"br",11.6,493.2,678.3],["S. M. Lima",2,"br",11.6,327.7,667],["L. H. C. Andrade",2,"br",11.6,211.7,590.9],["J. R. Silva",1,"br",8.2,408.6,722.3]],"links":[["B. S. Greatti","E. Veron",2],["B. S. Greatti","M. Allix",2],["B. S. Greatti","M. Sandrini",2],["B. S. Greatti","M. Vigier",2],["B. S. Greatti","R. F. Muniz",2],["B. S. Greatti","R. Valcarenghi",2],["B. S. Greatti","V. S. Zanuto",2],["E. Veron","M. Allix",2],["E. Veron","M. Sandrini",2],["E. Veron","M. Vigier",2],["E. Veron","R. F. Muniz",2],["E. Veron","R. Valcarenghi",2],["E. Veron","V. S. Zanuto",2],["M. Allix","M. Sandrini",2],["M. Allix","M. Vigier",2],["M. Allix","R. F. Muniz",2],["M. Allix","R. Valcarenghi",2],["M. Allix","V. S. Zanuto",2],["M. Sandrini","M. Vigier",2],["M. Sandrini","R. F. Muniz",6],["M. Sandrini","R. Valcarenghi",3],["M. Sandrini","V. S. Zanuto",6],["M. Vigier","R. F. Muniz",2],["M. Vigier","R. Valcarenghi",2],["M. Vigier","V. S. Zanuto",2],["R. F. Muniz","R. Valcarenghi",3],["R. F. Muniz","V. S. Zanuto",6],["R. Valcarenghi","V. S. Zanuto",3],["M. Sandrini","R. D. Bini",2],["R. D. Bini","R. F. Muniz",2],["R. D. Bini","R. Valcarenghi",2],["R. D. Bini","V. S. Zanuto",2],["M. S. Gibin","M. Sandrini",2],["M. S. Gibin","V. S. Zanuto",2],["G. J. Schiavon","L. C. Malacarne",2],["G. J. Schiavon","M. L. Baesso",2],["G. J. Schiavon","N. G. C. Astrath",2],["G. V. B. Lukasievicz","L. C. Malacarne",7],["G. V. B. Lukasievicz","L. S. Herculano",6],["G. V. B. Lukasievicz","M. L. Baesso",3],["G. V. B. Lukasievicz","N. G. C. Astrath",7],["G. V. B. Lukasievicz","O. A. Capeloto",4],["J. D. Marconi","L. C. Malacarne",2],["J. D. Marconi","L. S. Herculano",2],["J. D. Marconi","N. G. C. Astrath",2],["L. C. Malacarne","L. S. Herculano",6],["L. C. Malacarne","M. L. Baesso",9],["L. C. Malacarne","N. G. C. Astrath",14],["L. C. Malacarne","O. A. Capeloto",5],["L. S. Herculano","M. L. Baesso",2],["L. S. Herculano","M. Sandrini",3],["L. S. Herculano","N. G. C. Astrath",6],["L. S. Herculano","O. A. Capeloto",4],["M. L. Baesso","M. Sandrini",2],["M. L. Baesso","N. G. C. Astrath",9],["M. L. Baesso","O. A. Capeloto",2],["N. G. C. Astrath","O. A. Capeloto",5],["A. N. Medina","J. Shen",2],["A. N. Medina","L. C. Malacarne",2],["A. N. Medina","L. H. C. Andrade",2],["A. N. Medina","M. L. Baesso",4],["A. N. Medina","N. G. C. Astrath",2],["A. N. Medina","R. F. Muniz",2],["A. N. Medina","S. M. Lima",2],["A. N. Medina","V. S. Zanuto",2],["F. Sato","J. Shen",2],["F. Sato","L. C. Malacarne",2],["F. Sato","M. L. Baesso",2],["F. Sato","N. G. C. Astrath",2],["J. H. Rohling","L. A. O. Nunes",2],["J. H. Rohling","L. C. Malacarne",2],["J. H. Rohling","M. L. Baesso",4],["J. H. Rohling","N. G. C. Astrath",2],["J. Shen","L. C. Malacarne",3],["J. Shen","M. L. Baesso",3],["J. Shen","N. G. C. Astrath",3],["L. A. O. Nunes","M. L. Baesso",2],["L. C. Malacarne","V. S. Zanuto",5],["L. H. C. Andrade","M. L. Baesso",2],["L. H. C. Andrade","S. M. Lima",2],["M. L. Baesso","R. F. Muniz",2],["M. L. Baesso","S. M. Lima",2],["M. L. Baesso","V. S. Zanuto",3],["N. G. C. Astrath","V. S. Zanuto",5],["A. S. Torquato","E. L. Savi",2],["A. S. Torquato","E. Sehn",2],["A. S. Torquato","G. V. B. Lukasievicz",2],["A. S. Torquato","L. C. Malacarne",2],["A. S. Torquato","L. S. Herculano",2],["A. S. Torquato","N. G. C. Astrath",2],["E. L. Savi","E. Sehn",2],["E. L. Savi","G. V. B. Lukasievicz",2],["E. L. Savi","L. C. Malacarne",2],["E. L. Savi","L. S. Herculano",2],["E. L. Savi","N. G. C. Astrath",2],["E. Sehn","G. V. B. Lukasievicz",3],["E. Sehn","L. C. Malacarne",3],["E. Sehn","L. S. Herculano",3],["E. Sehn","N. G. C. Astrath",3],["G. V. B. Lukasievicz","V. G. Camargo",2],["G. V. B. Lukasievicz","V. S. Zanuto",2],["L. C. Malacarne","V. G. Camargo",3],["L. S. Herculano","V. G. Camargo",2],["L. S. Herculano","V. S. Zanuto",2],["N. G. C. Astrath","V. G. Camargo",3],["O. A. Capeloto","V. G. Camargo",3],["O. A. Capeloto","V. S. Zanuto",2],["V. G. Camargo","V. S. Zanuto",2],["B. Anghinoni","G. A. S. Flizikowski",2],["B. Anghinoni","L. C. Malacarne",2],["B. Anghinoni","M. L. Baesso",2],["B. Anghinoni","N. G. C. Astrath",2],["G. A. S. Flizikowski","L. C. Malacarne",3],["G. A. S. Flizikowski","M. L. Baesso",2],["G. A. S. Flizikowski","N. G. C. Astrath",3],["G. A. S. Flizikowski","O. A. Capeloto",2],["G. A. S. Flizikowski","V. G. Camargo",2],["L. S. Herculano","M. M. Taniguchi",2],["G. V. B. Lukasievicz","S. E. Bialkowski",2],["L. C. Malacarne","S. E. Bialkowski",3],["N. G. C. Astrath","S. E. Bialkowski",3],["L. C. Malacarne","R. S. Mendes",4],["M. L. Baesso","R. S. Mendes",3],["M. L. Baesso","S. E. Bialkowski",2],["N. G. C. Astrath","R. S. Mendes",3],["J. D. Marconi","M. M. Taniguchi",2],["J. Shen","P. R. B. Pedreira",2],["L. C. Malacarne","P. R. B. Pedreira",2],["M. L. Baesso","P. R. B. Pedreira",2],["N. G. C. Astrath","P. R. B. Pedreira",2],["G. A. S. Flizikowski","T. Požar",2],["B. Anghinoni","T. Požar",2],["M. L. Baesso","T. Požar",2],["L. C. Malacarne","T. Požar",2],["N. G. C. Astrath","T. Požar",2]]};
-  var netSel=null,netHover=null,MEID="M. P. Belançon";
+  var netSel=null,netHover=null,MEID="M. P. Belançon",NETN=38;
   function arc(x1,y1,x2,y2){var dx=x2-x1,dy=y2-y1,k=0.16;return "M"+x1+" "+y1+"Q"+((x1+x2)/2-dy*k).toFixed(1)+" "+((y1+y2)/2+dx*k).toFixed(1)+" "+x2+" "+y2}
   // list under the diagram: ten most frequent co-authors, or everyone linked to the selected bubble
   function netList(){
-    var L=lang(),pt=L==="pt",inst={},h,rows;CO.forEach(function(c){inst[c[0]]=INST[c[2]]});
+    var L=lang(),pt=L==="pt",inst={},h,rows;CO.forEach(function(c){inst[c[0]]=INST[c[2]]||c[2]});
     if(!netSel){h=pt?"Coautores mais frequentes":"Most frequent co-authors";rows=CO.slice().sort(function(a,b){return b[1]-a[1]}).slice(0,10).map(function(c){return [c[0],c[1]]})}
     else if(netSel===MEID){h=pt?"Todos os coautores na rede":"All co-authors in the network";rows=CO.slice().sort(function(a,b){return b[1]-a[1]}).map(function(c){return [c[0],c[1]]})}
     else{h=(pt?"Publicaram com ":"Published with ")+netSel;rows=[];NET.links.forEach(function(l){if(l[0]===netSel)rows.push([l[1],l[2]]);else if(l[1]===netSel)rows.push([l[0],l[2]])});
@@ -1193,7 +1228,7 @@ Perda = \(16 / 1600 = 0{,}01 = 99\%\)</p>
     NET.nodes.forEach(function(n){by[n[0]]=n;s+='<path class="bl sp" data-s="'+MEID+'" data-t="'+esc(n[0])+'" d="'+arc(M[0],M[1],n[4],n[5])+'" stroke-width="'+(0.6+1.1*Math.sqrt(n[1])).toFixed(1)+'"/>'});
     NET.links.slice().sort(function(a,b){return a[2]-b[2]}).forEach(function(l){var a=by[l[0]],b=by[l[1]];s+='<path class="bl" data-s="'+esc(l[0])+'" data-t="'+esc(l[1])+'" d="'+arc(a[4],a[5],b[4],b[5])+'" stroke-width="'+(0.6+1.5*Math.sqrt(l[2])).toFixed(1)+'"/>'});
     NET.nodes.forEach(function(n){s+='<g class="bb c-'+n[2]+'" tabindex="0" role="button" data-id="'+esc(n[0])+'" aria-label="'+esc(n[0]+", "+n[1]+art)+'"><circle cx="'+n[4]+'" cy="'+n[5]+'" r="'+n[3]+'"/><circle cx="'+n[4]+'" cy="'+n[5]+'" r="'+Math.max(n[3],16)+'" style="fill:transparent;stroke:none"/><text x="'+n[4]+'" y="'+(n[5]+n[3]+14).toFixed(1)+'">'+esc(n[0])+' <tspan class="bc">'+n[1]+'</tspan></text></g>'});
-    s+='<g class="bb c-utf c-me" tabindex="0" role="button" data-id="'+MEID+'" aria-label="'+MEID+", 38"+art+'"><circle cx="'+M[0]+'" cy="'+M[1]+'" r="'+M[2]+'"/><text x="'+M[0]+'" y="'+(M[1]-2)+'">'+MEID+'</text><text class="sm" x="'+M[0]+'" y="'+(M[1]+14)+'">38'+art+'</text></g>';
+    s+='<g class="bb c-utf c-me" tabindex="0" role="button" data-id="'+MEID+'" aria-label="'+MEID+", "+NETN+art+'"><circle cx="'+M[0]+'" cy="'+M[1]+'" r="'+M[2]+'"/><text x="'+M[0]+'" y="'+(M[1]-2)+'">'+MEID+'</text><text class="sm" x="'+M[0]+'" y="'+(M[1]+14)+'">'+NETN+art+'</text></g>';
     var el=document.getElementById("net-b");el.setAttribute("viewBox","0 0 "+NET.W+" "+NET.H);el.innerHTML=s;netApply();
     netList();
   }
@@ -1206,6 +1241,50 @@ Perda = \(16 / 1600 = 0{,}01 = 99\%\)</p>
     el.addEventListener("pointerover",function(e){if(e.pointerType!=="mouse")return;var id=idOf(e);if(id!==netHover){netHover=id;netApply()}});
     el.addEventListener("pointerleave",function(){if(netHover){netHover=null;netApply()}});
   })();
+
+  // OpenAlex data (data/openalex.json, regenerated monthly by .github/workflows/openalex.yml):
+  // impact panel and, when present, the co-author network
+  var OA=null;
+  function drawImpact(){
+    if(!OA)return;
+    var L=lang(),pt=L==="pt",A=OA.author,C=OA.citing,fmt=function(n){return n.toLocaleString(pt?"pt-BR":"en-US")};
+    var k=[[A.works,pt?"trabalhos":"works"],[A.cited_by,pt?"citações":"citations"],[A.h,"h-index"],[A.i10,"i10-index"],[C.works,pt?"trabalhos que citam":"citing works"]],h="";
+    k.forEach(function(x){h+='<div class="kpi"><b>'+fmt(x[0])+'</b><span>'+esc(x[1])+'</span></div>'});
+    document.getElementById("oa-kpis").innerHTML=h;
+    // citations per year
+    var by={},y0=9999,y1=0;OA.by_year.forEach(function(r){by[r.y]=r.cites;y0=Math.min(y0,r.y);y1=Math.max(y1,r.y)});
+    var W=640,H=230,pl=8,pb=26,pt_=22,n=y1-y0+1,bw=(W-2*pl)/n,mx=1,s="";
+    for(var y=y0;y<=y1;y++)mx=Math.max(mx,by[y]||0);
+    for(var y=y0;y<=y1;y++){var v=by[y]||0,bh=(H-pb-pt_)*v/mx,x=pl+(y-y0)*bw,cur=y===new Date().getFullYear();
+      s+='<rect class="bar'+(cur?' part':'')+'" x="'+(x+bw*.12).toFixed(1)+'" y="'+(H-pb-bh).toFixed(1)+'" width="'+(bw*.76).toFixed(1)+'" height="'+bh.toFixed(1)+'" rx="2"><title>'+y+': '+v+'</title></rect>';
+      if(v)s+='<text class="v" x="'+(x+bw/2).toFixed(1)+'" y="'+(H-pb-bh-5).toFixed(1)+'">'+v+'</text>';
+      s+='<text x="'+(x+bw/2).toFixed(1)+'" y="'+(H-8)+'">'+(n>12?String(y).slice(2):y)+'</text>'}
+    s+='<line x1="'+pl+'" x2="'+(W-pl)+'" y1="'+(H-pb)+'" y2="'+(H-pb)+'"/>';
+    var yr=document.getElementById("oa-years");yr.setAttribute("viewBox","0 0 "+W+" "+H);yr.innerHTML=s;
+    // top works
+    h="";OA.top_works.forEach(function(w){h+='<li><span><a href="'+esc(w.doi||("https://openalex.org/authors/"+A.id))+'" target="_blank" rel="noopener">'+esc(w.t)+'</a><span class="i">'+esc((w.v||"")+" · "+w.y)+'</span></span><span class="rc">'+w.c+'</span></li>'});
+    document.getElementById("oa-top").innerHTML=h;
+    // who cites
+    var rn=null;try{rn=new Intl.DisplayNames([pt?"pt-BR":"en"],{type:"region"})}catch(e){}
+    function rows(id,hid,title,list,fn){var mx=list.reduce(function(m,r){return Math.max(m,r.n)},1),o="";
+      list.forEach(function(r){var f=fn(r);o+='<li><span class="rn">'+esc(f[0])+(f[1]?'<span class="i">'+esc(f[1])+'</span>':'')+'</span><span class="bar"><i style="width:'+(100*r.n/mx).toFixed(0)+'%"></i></span><span class="rc">'+r.n+'</span></li>'});
+      document.getElementById(hid).textContent=title;document.getElementById(id).innerHTML=o}
+    rows("oa-c","oa-h-c",pt?"Países":"Countries",C.countries,function(r){var nm=r.id;try{nm=rn.of(r.id)||r.id}catch(e){}return [nm,""]});
+    rows("oa-i","oa-h-i",pt?"Instituições":"Institutions",C.institutions,function(r){return [r.name,""]});
+    rows("oa-a","oa-h-a",pt?"Autores":"Authors",C.authors,function(r){return [r.name,r.co?(pt?"coautor":"co-author"):""]});
+    var d=OA.generated.split("-"),M=pt?["jan","fev","mar","abr","mai","jun","jul","ago","set","out","nov","dez"]:["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+    document.getElementById("oa-cap").innerHTML=(pt?"Fonte: OpenAlex, dados de ":"Source: OpenAlex, data from ")+M[+d[1]-1]+"/"+d[0]+(pt?". Citações do último ano ainda parciais.":". Citations for the latest year are still partial.");
+  }
+  if(window.fetch)fetch("data/openalex.json").then(function(r){return r.json()}).then(function(d){
+    OA=d;
+    if(d.network&&d.network.nodes&&d.network.nodes.length){
+      NET={W:d.network.W,H:d.network.H,me:d.network.me,nodes:d.network.nodes,links:d.network.links};NETN=d.network.me_n;
+      CO=d.network.nodes.map(function(n){return [n[0],n[1],n[6]]});netSel=null;drawNet();
+      var ds=d.generated.split("-");
+      document.getElementById("net-cap").innerHTML='<span class="pt">Contagem sobre os '+NETN+' artigos em periódicos do OpenAlex (dados de '+ds[1]+'/'+ds[0]+', atualizados todo mês); a rede reúne os coautores com dois ou mais artigos em comum.</span><span class="en">Counted over the '+NETN+' journal articles in OpenAlex (data from '+ds[1]+'/'+ds[0]+', updated monthly); the network gathers co-authors with two or more articles in common.</span>';
+    }
+    document.getElementById("impacto").hidden=false;document.getElementById("nav-impacto").hidden=false;drawImpact();
+  }).catch(function(){});
 
   // Lógica Eco: click-to-load player. Set LE_FIRST to the first episode's YouTube id to show its real thumbnail.
   var LE_LIST="PL_PoCnQXeqNJKAZ7yU-j0yZdTOOKI-I1M",LE_FIRST="";
@@ -1253,7 +1332,7 @@ Perda = \(16 / 1600 = 0{,}01 = 99\%\)</p>
 
   // highlight the nav item of the section being read
   (function(){
-    var GROUP={pesquisa:"pesquisa",projetos:"pesquisa",rede:"pesquisa",publicacoes:"pesquisa",orientacoes:"pesquisa",ferramentas:"ferramentas",divulgacao:"divulgacao",blog:"blog",ensino:"ensino",contato:"contato"};
+    var GROUP={pesquisa:"pesquisa",projetos:"pesquisa",rede:"pesquisa",impacto:"pesquisa",publicacoes:"pesquisa",orientacoes:"pesquisa",ferramentas:"ferramentas",divulgacao:"divulgacao",blog:"blog",ensino:"ensino",contato:"contato"};
     var secs=Array.prototype.slice.call(document.querySelectorAll("main section[id]")).filter(function(x){return GROUP[x.id]});
     var nav=document.getElementById("topnav"),links=nav.querySelectorAll("a[data-k]"),cur=null,tick=false;
     function update(){tick=false;var k=null,line=Math.min(window.innerHeight*0.25,160);

@@ -1,6 +1,6 @@
 # CONTEXTO — Site pessoal (mbelancon.github.io)
 
-Arquivo para o Claude. O README do repositório explica como editar.
+Estado e estrutura do site, para o Claude. As regras de trabalho estão no `CLAUDE.md`; o README explica como editar.
 Cópias iguais: na raiz do repositório e na pasta do projeto (`CONTEXTO.md`). Ao mudar uma, atualize a outra.
 
 ## Objetivo
@@ -19,7 +19,7 @@ pelo GitHub Pages. Atrativo para estudantes e funcional para ele como pesquisado
 - Modelo de post: `_modelo-post.md` (não é publicado); tags e nomes PT/EN em `_data/tags.yml`
 - Layouts do blog em `_layouts/` (`base`, `post`) e `_includes/`; estilos em `assets/blog.css`, que repete
   as cores do `index.html` (mudar nos dois); `assets/blog.js` faz a troca PT/EN (mesma preferência salva) e o player
-- `_config.yml` exclui `README.md` e `CONTEXTO.md` da publicação
+- `_config.yml` exclui `README.md`, `CONTEXTO.md` e `CLAUDE.md` da publicação
 - Testar localmente: `jekyll build` (Jekyll 3.10, a versão do GitHub Pages) e conferir que o `index.html` gerado é idêntico
 
 ## Decisões de conteúdo

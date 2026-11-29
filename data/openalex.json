@@ -1,0 +1,381 @@
+{
+ "generated": "2026-11-29",
+ "author": {
+  "id": "A5076449646",
+  "name": "Marcos Paulo Belançon",
+  "works": 55,
+  "cited_by": 725,
+  "h": 14,
+  "i10": 26
+ },
+ "by_year": [
+  {
+   "y": 2008,
+   "works": 1,
+   "cites": 0
+  },
+  {
+   "y": 2010,
+   "works": 2,
+   "cites": 0
+  },
+  {
+   "y": 2011,
+   "works": 5,
+   "cites": 0
+  },
+  {
+   "y": 2012,
+   "works": 1,
+   "cites": 8
+  },
+  {
+   "y": 2013,
+   "works": 3,
+   "cites": 27
+  },
+  {
+   "y": 2014,
+   "works": 1,
+   "cites": 28
+  },
+  {
+   "y": 2015,
+   "works": 1,
+   "cites": 26
+  },
+  {
+   "y": 2016,
+   "works": 0,
+   "cites": 21
+  },
+  {
+   "y": 2017,
+   "works": 5,
+   "cites": 27
+  },
+  {
+   "y": 2018,
+   "works": 5,
+   "cites": 16
+  },
+  {
+   "y": 2019,
+   "works": 1,
+   "cites": 49
+  },
+  {
+   "y": 2020,
+   "works": 7,
+   "cites": 23
+  },
+  {
+   "y": 2021,
+   "works": 5,
+   "cites": 41
+  },
+  {
+   "y": 2022,
+   "works": 7,
+   "cites": 59
+  },
+  {
+   "y": 2023,
+   "works": 2,
+   "cites": 104
+  },
+  {
+   "y": 2024,
+   "works": 2,
+   "cites": 64
+  },
+  {
+   "y": 2025,
+   "works": 3,
+   "cites": 110
+  },
+  {
+   "y": 2026,
+   "works": 4,
+   "cites": 105
+  }
+ ],
+ "top_works": [
+  {
+   "t": "Near-IR emission in Pr3+single doped and tunable near-IR emission in Pr3+/Yb3+ codoped tellurite tungstate glasses for broadband optical amplifiers",
+   "y": 2014,
+   "c": 86,
+   "doi": "https://doi.org/10.1016/j.optmat.2014.01.014",
+   "v": "Optical Materials"
+  },
+  {
+   "t": "Time-resolved thermal mirror method: A theoretical study",
+   "y": 2008,
+   "c": 53,
+   "doi": "https://doi.org/10.1063/1.2975997",
+   "v": "Journal of Applied Physics"
+  },
+  {
+   "t": "Spectroscopic properties, concentration quenching, and laser investigations of Yb^3+-doped calcium aluminosilicate glasses",
+   "y": 2011,
+   "c": 51,
+   "doi": "https://doi.org/10.1364/josab.28.002510",
+   "v": "Journal of the Optical Society of America B"
+  },
+  {
+   "t": "The role of Ce 3 + /Ce 4 + in the spectroscopic properties of cerium oxide doped zinc-tellurite glasses prepared under air",
+   "y": 2020,
+   "c": 37,
+   "doi": "https://doi.org/10.1016/j.jnoncrysol.2020.120307",
+   "v": "Journal of Non-Crystalline Solids"
+  },
+  {
+   "t": "Glassy materials for Silicon-based solar panels: Present and future",
+   "y": 2023,
+   "c": 35,
+   "doi": "https://doi.org/10.1016/j.jnoncrysol.2023.122548",
+   "v": "Journal of Non-Crystalline Solids"
+  },
+  {
+   "t": "Towards long term sustainability of c-Si solar panels: The environmental benefits of glass sheet recovery",
+   "y": 2022,
+   "c": 34,
+   "doi": "https://doi.org/10.1016/j.ref.2022.06.009",
+   "v": "Renewable energy focus"
+  }
+ ],
+ "citing": {
+  "works": 574,
+  "countries": [
+   {
+    "id": "BR",
+    "n": 152
+   },
+   {
+    "id": "CN",
+    "n": 131
+   },
+   {
+    "id": "US",
+    "n": 53
+   },
+   {
+    "id": "IN",
+    "n": 52
+   },
+   {
+    "id": "PL",
+    "n": 35
+   },
+   {
+    "id": "FR",
+    "n": 29
+   },
+   {
+    "id": "IT",
+    "n": 20
+   },
+   {
+    "id": "SA",
+    "n": 19
+   },
+   {
+    "id": "KR",
+    "n": 18
+   },
+   {
+    "id": "RU",
+    "n": 17
+   },
+   {
+    "id": "EG",
+    "n": 16
+   },
+   {
+    "id": "TH",
+    "n": 13
+   },
+   {
+    "id": "AU",
+    "n": 12
+   },
+   {
+    "id": "CA",
+    "n": 12
+   },
+   {
+    "id": "DE",
+    "n": 12
+   }
+  ],
+  "institutions": [
+   {
+    "id": "I123443094",
+    "name": "Universidade Estadual de Maringá",
+    "n": 62
+   },
+   {
+    "id": "I17974374",
+    "name": "Universidade de São Paulo",
+    "n": 41
+   },
+   {
+    "id": "I1283613182",
+    "name": "Universidade Tecnológica Federal do Paraná",
+    "n": 27
+   },
+   {
+    "id": "I4405267372",
+    "name": "Instituto de Física de São Carlos",
+    "n": 25
+   },
+   {
+    "id": "I19820366",
+    "name": "Chinese Academy of Sciences",
+    "n": 22
+   },
+   {
+    "id": "I1294671590",
+    "name": "Centre National de la Recherche Scientifique",
+    "n": 20
+   },
+   {
+    "id": "I109935558",
+    "name": "Ningbo University",
+    "n": 15
+   },
+   {
+    "id": "I121980950",
+    "name": "Utah State University",
+    "n": 14
+   },
+   {
+    "id": "I100532134",
+    "name": "Lyon 1 Université",
+    "n": 13
+   },
+   {
+    "id": "I2802295813",
+    "name": "Universidade Estadual de Mato Grosso do Sul",
+    "n": 13
+   },
+   {
+    "id": "I4210153299",
+    "name": "Włodzimierz Trzebiatowski Institute of Low Temperature and Structure Research",
+    "n": 13
+   },
+   {
+    "id": "I79889768",
+    "name": "Universidade Federal de Alagoas",
+    "n": 12
+   },
+   {
+    "id": "I4210135349",
+    "name": "Shanghai Institute of Optics and Fine Mechanics",
+    "n": 11
+   },
+   {
+    "id": "I4210139698",
+    "name": "Nakhon Pathom Rajabhat University",
+    "n": 11
+   },
+   {
+    "id": "I99542240",
+    "name": "Polish Academy of Sciences",
+    "n": 11
+   }
+  ],
+  "authors": [
+   {
+    "id": "A5014669421",
+    "name": "Nelson G. C. Astrath",
+    "n": 42,
+    "co": true
+   },
+   {
+    "id": "A5079638009",
+    "name": "Mauro Luciano Baesso",
+    "n": 41,
+    "co": true
+   },
+   {
+    "id": "A5023139160",
+    "name": "Luís Carlos Malacarne",
+    "n": 32,
+    "co": true
+   },
+   {
+    "id": "A5060367027",
+    "name": "Vitor Santaella Zanuto",
+    "n": 21,
+    "co": true
+   },
+   {
+    "id": "A5086650421",
+    "name": "Luiz A. O. Nunes",
+    "n": 20,
+    "co": true
+   },
+   {
+    "id": "A5003090549",
+    "name": "Gustavo V. B. Lukasievicz",
+    "n": 16,
+    "co": true
+   },
+   {
+    "id": "A5014328011",
+    "name": "Stephen Edward Bialkowski",
+    "n": 14,
+    "co": true
+   },
+   {
+    "id": "A5067384218",
+    "name": "Yaxun Zhou",
+    "n": 14,
+    "co": false
+   },
+   {
+    "id": "A5007779539",
+    "name": "G. Boulon",
+    "n": 13,
+    "co": false
+   },
+   {
+    "id": "A5018683434",
+    "name": "S.M. Lima",
+    "n": 13,
+    "co": true
+   },
+   {
+    "id": "A5028634164",
+    "name": "Yannick Guyot",
+    "n": 13,
+    "co": false
+   },
+   {
+    "id": "A5003673485",
+    "name": "Carlos Jacinto",
+    "n": 11,
+    "co": false
+   },
+   {
+    "id": "A5054428113",
+    "name": "L.H.C. Andrade",
+    "n": 11,
+    "co": true
+   },
+   {
+    "id": "A5007146400",
+    "name": "Jingtao Dong",
+    "n": 10,
+    "co": false
+   },
+   {
+    "id": "A5027462127",
+    "name": "J. H. Rohling",
+    "n": 10,
+    "co": true
+   }
+  ]
+ }
+}
