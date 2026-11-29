@@ -1275,7 +1275,7 @@ Perda = \(16 / 1600 = 0{,}01 = 99\%\)</p>
     var d=OA.generated.split("-"),M=pt?["jan","fev","mar","abr","mai","jun","jul","ago","set","out","nov","dez"]:["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
     document.getElementById("oa-cap").innerHTML=(pt?"Fonte: OpenAlex, dados de ":"Source: OpenAlex, data from ")+M[+d[1]-1]+"/"+d[0]+(pt?". Citações do último ano ainda parciais.":". Citations for the latest year are still partial.");
   }
-  if(window.fetch)fetch("data/openalex.json").then(function(r){return r.json()}).then(function(d){
+  if(window.fetch)fetch("data/openalex.json",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(d){
     OA=d;
     if(d.network&&d.network.nodes&&d.network.nodes.length){
       NET={W:d.network.W,H:d.network.H,me:d.network.me,nodes:d.network.nodes,links:d.network.links};NETN=d.network.me_n;
