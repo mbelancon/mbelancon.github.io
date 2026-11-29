@@ -196,11 +196,11 @@
     "n": 13
    },
    {
-    "id": "AU",
+    "id": "TR",
     "n": 12
    },
    {
-    "id": "CA",
+    "id": "AU",
     "n": 12
    },
    {
@@ -250,6 +250,11 @@
     "n": 14
    },
    {
+    "id": "I4210153299",
+    "name": "Włodzimierz Trzebiatowski Institute of Low Temperature and Structure Research",
+    "n": 13
+   },
+   {
     "id": "I100532134",
     "name": "Lyon 1 Université",
     "n": 13
@@ -260,14 +265,14 @@
     "n": 13
    },
    {
-    "id": "I4210153299",
-    "name": "Włodzimierz Trzebiatowski Institute of Low Temperature and Structure Research",
-    "n": 13
-   },
-   {
     "id": "I79889768",
     "name": "Universidade Federal de Alagoas",
     "n": 12
+   },
+   {
+    "id": "I99542240",
+    "name": "Polish Academy of Sciences",
+    "n": 11
    },
    {
     "id": "I4210135349",
@@ -277,11 +282,6 @@
    {
     "id": "I4210139698",
     "name": "Nakhon Pathom Rajabhat University",
-    "n": 11
-   },
-   {
-    "id": "I99542240",
-    "name": "Polish Academy of Sciences",
     "n": 11
    }
   ],
@@ -323,22 +323,28 @@
     "co": true
    },
    {
-    "id": "A5014328011",
-    "name": "Stephen Edward Bialkowski",
-    "n": 14,
-    "co": true
-   },
-   {
     "id": "A5067384218",
     "name": "Yaxun Zhou",
     "n": 14,
     "co": false
    },
    {
+    "id": "A5014328011",
+    "name": "Stephen Edward Bialkowski",
+    "n": 14,
+    "co": true
+   },
+   {
+    "id": "A5028634164",
+    "name": "Yannick Guyot",
+    "n": 13,
+    "co": true
+   },
+   {
     "id": "A5007779539",
     "name": "G. Boulon",
     "n": 13,
-    "co": false
+    "co": true
    },
    {
     "id": "A5018683434",
@@ -347,21 +353,21 @@
     "co": true
    },
    {
-    "id": "A5028634164",
-    "name": "Yannick Guyot",
-    "n": 13,
-    "co": false
+    "id": "A5054428113",
+    "name": "L.H.C. Andrade",
+    "n": 11,
+    "co": true
    },
    {
     "id": "A5003673485",
     "name": "Carlos Jacinto",
     "n": 11,
-    "co": false
+    "co": true
    },
    {
-    "id": "A5054428113",
-    "name": "L.H.C. Andrade",
-    "n": 11,
+    "id": "A5027462127",
+    "name": "J. H. Rohling",
+    "n": 10,
     "co": true
    },
    {
@@ -369,13 +375,1082 @@
     "name": "Jingtao Dong",
     "n": 10,
     "co": false
-   },
-   {
-    "id": "A5027462127",
-    "name": "J. H. Rohling",
-    "n": 10,
-    "co": true
    }
+  ]
+ },
+ "network": {
+  "W": 860,
+  "H": 790,
+  "me": [
+   430,
+   390,
+   50.5
+  ],
+  "me_n": 39,
+  "nodes": [
+   [
+    "L. C. Malacarne",
+    14,
+    "uem",
+    30.7,
+    309.1,
+    353.8,
+    "Universidade Estadual de Maringá"
+   ],
+   [
+    "M. L. Baesso",
+    13,
+    "uem",
+    29.6,
+    379.6,
+    455.6,
+    "Universidade Estadual de Maringá"
+   ],
+   [
+    "N. G. C. Astrath",
+    13,
+    "uem",
+    29.6,
+    353.2,
+    307.1,
+    "Universidade Estadual de Maringá"
+   ],
+   [
+    "V. S. Zanuto",
+    11,
+    "uem",
+    27.2,
+    321.0,
+    471.5,
+    "Universidade Estadual de Maringá"
+   ],
+   [
+    "L. S. Herculano",
+    10,
+    "utf",
+    25.9,
+    360.7,
+    248.0,
+    "Universidade Tecnológica Federal do Paraná"
+   ],
+   [
+    "M. Sandrini",
+    9,
+    "utf",
+    24.6,
+    435.8,
+    538.8,
+    "Universidade Tecnológica Federal do Paraná"
+   ],
+   [
+    "R. F. Muniz",
+    8,
+    "uem",
+    23.2,
+    374.3,
+    556.6,
+    "Universidade Estadual de Maringá"
+   ],
+   [
+    "G. V. B. Lukasievicz",
+    7,
+    "utf",
+    21.7,
+    405.5,
+    222.4,
+    "Universidade Tecnológica Federal do Paraná"
+   ],
+   [
+    "J. D. Marconi",
+    5,
+    "br",
+    18.3,
+    570.9,
+    237.5,
+    "Universidade Federal do ABC"
+   ],
+   [
+    "J. H. Rohling",
+    5,
+    "uem",
+    18.3,
+    611.8,
+    464.9,
+    "Universidade Estadual de Maringá"
+   ],
+   [
+    "O. A. Capeloto",
+    5,
+    "uem",
+    18.3,
+    271.9,
+    257.3,
+    "Universidade Estadual de Maringá"
+   ],
+   [
+    "R. S. Mendes",
+    4,
+    "uem",
+    16.4,
+    194.3,
+    323.2,
+    "Universidade Estadual de Maringá"
+   ],
+   [
+    "G. A. S. Flizikowski",
+    4,
+    "uem",
+    16.4,
+    200.6,
+    380.3,
+    "Universidade Estadual de Maringá"
+   ],
+   [
+    "A. N. Medina",
+    3,
+    "uem",
+    14.2,
+    240.7,
+    584.8,
+    "Universidade Estadual de Maringá"
+   ],
+   [
+    "M. M. Taniguchi",
+    3,
+    "utf",
+    14.2,
+    613.9,
+    160.1,
+    "Universidade Tecnológica Federal do Paraná"
+   ],
+   [
+    "E. Sehn",
+    3,
+    "utf",
+    14.2,
+    407.7,
+    114.4,
+    "Universidade Tecnológica Federal do Paraná"
+   ],
+   [
+    "E. L. Savi",
+    3,
+    "uem",
+    14.2,
+    323.7,
+    136.8,
+    "Universidade Estadual de Maringá"
+   ],
+   [
+    "L. A. O. Nunes",
+    3,
+    "br",
+    14.2,
+    685.6,
+    494.7,
+    "Universidade de São Paulo"
+   ],
+   [
+    "V. G. Camargo",
+    3,
+    "uem",
+    14.2,
+    204.1,
+    220.8,
+    "Universidade Estadual de Maringá"
+   ],
+   [
+    "S. E. Bialkowski",
+    3,
+    "ext",
+    14.2,
+    457.5,
+    638.5,
+    "Utah State University"
+   ],
+   [
+    "A. P. Simon",
+    3,
+    "utf",
+    14.2,
+    550.9,
+    109.0,
+    "Universidade Tecnológica Federal do Paraná"
+   ],
+   [
+    "R. Valcarenghi",
+    3,
+    "utf",
+    14.2,
+    517.8,
+    645.4,
+    "Universidade Tecnológica Federal do Paraná"
+   ],
+   [
+    "F. Sato",
+    2,
+    "uem",
+    11.6,
+    109.7,
+    260.4,
+    "Universidade Estadual de Maringá"
+   ],
+   [
+    "J. Shen",
+    2,
+    "ext",
+    11.6,
+    283.0,
+    666.9,
+    "National Research Council Canada"
+   ],
+   [
+    "S. M. Lima",
+    2,
+    "br",
+    11.6,
+    548.6,
+    723.4,
+    "Universidade Estadual de Mato Grosso do Sul"
+   ],
+   [
+    "A. S. Torquato",
+    2,
+    "utf",
+    11.6,
+    425.1,
+    45.8,
+    "Universidade Tecnológica Federal do Paraná"
+   ],
+   [
+    "I. A. A. Terra",
+    2,
+    "br",
+    11.6,
+    767.2,
+    470.7,
+    "Universidade de São Paulo"
+   ],
+   [
+    "L. J. Borrero-González",
+    2,
+    "br",
+    11.6,
+    736.7,
+    555.9,
+    "Universidade de São Paulo"
+   ],
+   [
+    "O. L. Malta",
+    2,
+    "br",
+    11.6,
+    688.0,
+    616.4,
+    "Universidade Federal de Pernambuco"
+   ],
+   [
+    "M. S. Gibin",
+    2,
+    "uem",
+    11.6,
+    261.6,
+    92.0,
+    "Universidade Estadual de Maringá"
+   ],
+   [
+    "G. J. Schiavon",
+    2,
+    "utf",
+    11.6,
+    693.3,
+    187.3,
+    "Universidade Tecnológica Federal do Paraná"
+   ],
+   [
+    "B. Anghinoni",
+    2,
+    "uem",
+    11.6,
+    85.0,
+    392.8,
+    "Universidade Estadual de Maringá"
+   ],
+   [
+    "T. Požar",
+    2,
+    "ext",
+    11.6,
+    102.0,
+    480.6,
+    "University of Ljubljana"
+   ],
+   [
+    "R. D. Bini",
+    2,
+    "utf",
+    11.6,
+    746.4,
+    385.5,
+    "Universidade Tecnológica Federal do Paraná"
+   ],
+   [
+    "B. S. Greatti",
+    2,
+    "uem",
+    11.6,
+    197.0,
+    644.3,
+    "Universidade Estadual de Maringá"
+   ],
+   [
+    "R. Schneider",
+    2,
+    "utf",
+    11.6,
+    774.6,
+    291.3,
+    "Universidade Tecnológica Federal do Paraná"
+   ],
+   [
+    "M. Vigier",
+    2,
+    "ext",
+    11.6,
+    255.7,
+    700.3,
+    "Conditions Extrêmes et Matériaux Haute Température et Irradiation"
+   ],
+   [
+    "E. Véron",
+    2,
+    "ext",
+    11.6,
+    413.7,
+    733.8,
+    "Conditions Extrêmes et Matériaux Haute Température et Irradiation"
+   ],
+   [
+    "M. M. B. Allix",
+    2,
+    "ext",
+    11.6,
+    345.6,
+    726.8,
+    "Conditions Extrêmes et Matériaux Haute Température et Irradiation"
+   ]
+  ],
+  "links": [
+   [
+    "L. C. Malacarne",
+    "N. G. C. Astrath",
+    13
+   ],
+   [
+    "L. C. Malacarne",
+    "M. L. Baesso",
+    8
+   ],
+   [
+    "M. L. Baesso",
+    "N. G. C. Astrath",
+    8
+   ],
+   [
+    "G. V. B. Lukasievicz",
+    "L. C. Malacarne",
+    7
+   ],
+   [
+    "G. V. B. Lukasievicz",
+    "N. G. C. Astrath",
+    7
+   ],
+   [
+    "M. Sandrini",
+    "R. F. Muniz",
+    7
+   ],
+   [
+    "R. F. Muniz",
+    "V. S. Zanuto",
+    7
+   ],
+   [
+    "G. V. B. Lukasievicz",
+    "L. S. Herculano",
+    6
+   ],
+   [
+    "L. C. Malacarne",
+    "L. S. Herculano",
+    6
+   ],
+   [
+    "L. S. Herculano",
+    "N. G. C. Astrath",
+    6
+   ],
+   [
+    "M. Sandrini",
+    "V. S. Zanuto",
+    6
+   ],
+   [
+    "J. H. Rohling",
+    "M. L. Baesso",
+    5
+   ],
+   [
+    "L. C. Malacarne",
+    "O. A. Capeloto",
+    5
+   ],
+   [
+    "L. C. Malacarne",
+    "V. S. Zanuto",
+    5
+   ],
+   [
+    "N. G. C. Astrath",
+    "O. A. Capeloto",
+    5
+   ],
+   [
+    "N. G. C. Astrath",
+    "V. S. Zanuto",
+    5
+   ],
+   [
+    "G. A. S. Flizikowski",
+    "L. C. Malacarne",
+    4
+   ],
+   [
+    "G. A. S. Flizikowski",
+    "N. G. C. Astrath",
+    4
+   ],
+   [
+    "G. V. B. Lukasievicz",
+    "O. A. Capeloto",
+    4
+   ],
+   [
+    "L. C. Malacarne",
+    "R. S. Mendes",
+    4
+   ],
+   [
+    "L. S. Herculano",
+    "O. A. Capeloto",
+    4
+   ],
+   [
+    "A. N. Medina",
+    "M. L. Baesso",
+    3
+   ],
+   [
+    "E. L. Savi",
+    "G. V. B. Lukasievicz",
+    3
+   ],
+   [
+    "E. L. Savi",
+    "L. C. Malacarne",
+    3
+   ],
+   [
+    "E. L. Savi",
+    "L. S. Herculano",
+    3
+   ],
+   [
+    "E. L. Savi",
+    "N. G. C. Astrath",
+    3
+   ],
+   [
+    "E. Sehn",
+    "G. V. B. Lukasievicz",
+    3
+   ],
+   [
+    "E. Sehn",
+    "L. C. Malacarne",
+    3
+   ],
+   [
+    "E. Sehn",
+    "L. S. Herculano",
+    3
+   ],
+   [
+    "E. Sehn",
+    "N. G. C. Astrath",
+    3
+   ],
+   [
+    "G. A. S. Flizikowski",
+    "O. A. Capeloto",
+    3
+   ],
+   [
+    "G. A. S. Flizikowski",
+    "V. G. Camargo",
+    3
+   ],
+   [
+    "G. V. B. Lukasievicz",
+    "M. L. Baesso",
+    3
+   ],
+   [
+    "J. H. Rohling",
+    "L. A. O. Nunes",
+    3
+   ],
+   [
+    "L. A. O. Nunes",
+    "M. L. Baesso",
+    3
+   ],
+   [
+    "L. C. Malacarne",
+    "S. E. Bialkowski",
+    3
+   ],
+   [
+    "L. C. Malacarne",
+    "V. G. Camargo",
+    3
+   ],
+   [
+    "L. S. Herculano",
+    "M. Sandrini",
+    3
+   ],
+   [
+    "M. L. Baesso",
+    "R. S. Mendes",
+    3
+   ],
+   [
+    "M. L. Baesso",
+    "V. S. Zanuto",
+    3
+   ],
+   [
+    "M. Sandrini",
+    "R. Valcarenghi",
+    3
+   ],
+   [
+    "N. G. C. Astrath",
+    "R. S. Mendes",
+    3
+   ],
+   [
+    "N. G. C. Astrath",
+    "S. E. Bialkowski",
+    3
+   ],
+   [
+    "N. G. C. Astrath",
+    "V. G. Camargo",
+    3
+   ],
+   [
+    "O. A. Capeloto",
+    "V. G. Camargo",
+    3
+   ],
+   [
+    "R. F. Muniz",
+    "R. Valcarenghi",
+    3
+   ],
+   [
+    "R. Valcarenghi",
+    "V. S. Zanuto",
+    3
+   ],
+   [
+    "A. N. Medina",
+    "R. F. Muniz",
+    2
+   ],
+   [
+    "A. N. Medina",
+    "S. M. Lima",
+    2
+   ],
+   [
+    "A. N. Medina",
+    "V. S. Zanuto",
+    2
+   ],
+   [
+    "A. S. Torquato",
+    "E. L. Savi",
+    2
+   ],
+   [
+    "A. S. Torquato",
+    "E. Sehn",
+    2
+   ],
+   [
+    "A. S. Torquato",
+    "G. V. B. Lukasievicz",
+    2
+   ],
+   [
+    "A. S. Torquato",
+    "L. C. Malacarne",
+    2
+   ],
+   [
+    "A. S. Torquato",
+    "L. S. Herculano",
+    2
+   ],
+   [
+    "A. S. Torquato",
+    "N. G. C. Astrath",
+    2
+   ],
+   [
+    "B. Anghinoni",
+    "G. A. S. Flizikowski",
+    2
+   ],
+   [
+    "B. Anghinoni",
+    "L. C. Malacarne",
+    2
+   ],
+   [
+    "B. Anghinoni",
+    "M. L. Baesso",
+    2
+   ],
+   [
+    "B. Anghinoni",
+    "N. G. C. Astrath",
+    2
+   ],
+   [
+    "B. Anghinoni",
+    "T. Požar",
+    2
+   ],
+   [
+    "B. S. Greatti",
+    "E. Véron",
+    2
+   ],
+   [
+    "B. S. Greatti",
+    "M. M. B. Allix",
+    2
+   ],
+   [
+    "B. S. Greatti",
+    "M. Sandrini",
+    2
+   ],
+   [
+    "B. S. Greatti",
+    "M. Vigier",
+    2
+   ],
+   [
+    "B. S. Greatti",
+    "R. F. Muniz",
+    2
+   ],
+   [
+    "B. S. Greatti",
+    "R. Valcarenghi",
+    2
+   ],
+   [
+    "B. S. Greatti",
+    "V. S. Zanuto",
+    2
+   ],
+   [
+    "E. L. Savi",
+    "E. Sehn",
+    2
+   ],
+   [
+    "E. L. Savi",
+    "M. L. Baesso",
+    2
+   ],
+   [
+    "E. Véron",
+    "M. M. B. Allix",
+    2
+   ],
+   [
+    "E. Véron",
+    "M. Sandrini",
+    2
+   ],
+   [
+    "E. Véron",
+    "M. Vigier",
+    2
+   ],
+   [
+    "E. Véron",
+    "R. F. Muniz",
+    2
+   ],
+   [
+    "E. Véron",
+    "R. Valcarenghi",
+    2
+   ],
+   [
+    "E. Véron",
+    "V. S. Zanuto",
+    2
+   ],
+   [
+    "F. Sato",
+    "J. Shen",
+    2
+   ],
+   [
+    "F. Sato",
+    "L. C. Malacarne",
+    2
+   ],
+   [
+    "F. Sato",
+    "M. L. Baesso",
+    2
+   ],
+   [
+    "F. Sato",
+    "N. G. C. Astrath",
+    2
+   ],
+   [
+    "G. A. S. Flizikowski",
+    "G. V. B. Lukasievicz",
+    2
+   ],
+   [
+    "G. A. S. Flizikowski",
+    "L. S. Herculano",
+    2
+   ],
+   [
+    "G. A. S. Flizikowski",
+    "M. L. Baesso",
+    2
+   ],
+   [
+    "G. A. S. Flizikowski",
+    "T. Požar",
+    2
+   ],
+   [
+    "G. A. S. Flizikowski",
+    "V. S. Zanuto",
+    2
+   ],
+   [
+    "G. J. Schiavon",
+    "L. C. Malacarne",
+    2
+   ],
+   [
+    "G. J. Schiavon",
+    "M. L. Baesso",
+    2
+   ],
+   [
+    "G. J. Schiavon",
+    "N. G. C. Astrath",
+    2
+   ],
+   [
+    "G. V. B. Lukasievicz",
+    "S. E. Bialkowski",
+    2
+   ],
+   [
+    "G. V. B. Lukasievicz",
+    "V. G. Camargo",
+    2
+   ],
+   [
+    "G. V. B. Lukasievicz",
+    "V. S. Zanuto",
+    2
+   ],
+   [
+    "I. A. A. Terra",
+    "J. H. Rohling",
+    2
+   ],
+   [
+    "I. A. A. Terra",
+    "L. A. O. Nunes",
+    2
+   ],
+   [
+    "I. A. A. Terra",
+    "L. J. Borrero-González",
+    2
+   ],
+   [
+    "I. A. A. Terra",
+    "M. L. Baesso",
+    2
+   ],
+   [
+    "I. A. A. Terra",
+    "O. L. Malta",
+    2
+   ],
+   [
+    "J. D. Marconi",
+    "L. C. Malacarne",
+    2
+   ],
+   [
+    "J. D. Marconi",
+    "L. S. Herculano",
+    2
+   ],
+   [
+    "J. D. Marconi",
+    "M. M. Taniguchi",
+    2
+   ],
+   [
+    "J. D. Marconi",
+    "N. G. C. Astrath",
+    2
+   ],
+   [
+    "J. H. Rohling",
+    "L. C. Malacarne",
+    2
+   ],
+   [
+    "J. H. Rohling",
+    "L. J. Borrero-González",
+    2
+   ],
+   [
+    "J. H. Rohling",
+    "N. G. C. Astrath",
+    2
+   ],
+   [
+    "J. H. Rohling",
+    "O. L. Malta",
+    2
+   ],
+   [
+    "J. Shen",
+    "L. C. Malacarne",
+    2
+   ],
+   [
+    "J. Shen",
+    "M. L. Baesso",
+    2
+   ],
+   [
+    "J. Shen",
+    "N. G. C. Astrath",
+    2
+   ],
+   [
+    "L. A. O. Nunes",
+    "L. J. Borrero-González",
+    2
+   ],
+   [
+    "L. A. O. Nunes",
+    "O. L. Malta",
+    2
+   ],
+   [
+    "L. C. Malacarne",
+    "T. Požar",
+    2
+   ],
+   [
+    "L. J. Borrero-González",
+    "M. L. Baesso",
+    2
+   ],
+   [
+    "L. J. Borrero-González",
+    "O. L. Malta",
+    2
+   ],
+   [
+    "L. S. Herculano",
+    "M. L. Baesso",
+    2
+   ],
+   [
+    "L. S. Herculano",
+    "M. M. Taniguchi",
+    2
+   ],
+   [
+    "L. S. Herculano",
+    "V. G. Camargo",
+    2
+   ],
+   [
+    "L. S. Herculano",
+    "V. S. Zanuto",
+    2
+   ],
+   [
+    "M. L. Baesso",
+    "M. Sandrini",
+    2
+   ],
+   [
+    "M. L. Baesso",
+    "O. A. Capeloto",
+    2
+   ],
+   [
+    "M. L. Baesso",
+    "O. L. Malta",
+    2
+   ],
+   [
+    "M. L. Baesso",
+    "R. F. Muniz",
+    2
+   ],
+   [
+    "M. L. Baesso",
+    "S. E. Bialkowski",
+    2
+   ],
+   [
+    "M. L. Baesso",
+    "S. M. Lima",
+    2
+   ],
+   [
+    "M. L. Baesso",
+    "T. Požar",
+    2
+   ],
+   [
+    "M. M. B. Allix",
+    "M. Sandrini",
+    2
+   ],
+   [
+    "M. M. B. Allix",
+    "M. Vigier",
+    2
+   ],
+   [
+    "M. M. B. Allix",
+    "R. F. Muniz",
+    2
+   ],
+   [
+    "M. M. B. Allix",
+    "R. Valcarenghi",
+    2
+   ],
+   [
+    "M. M. B. Allix",
+    "V. S. Zanuto",
+    2
+   ],
+   [
+    "M. S. Gibin",
+    "M. Sandrini",
+    2
+   ],
+   [
+    "M. S. Gibin",
+    "R. F. Muniz",
+    2
+   ],
+   [
+    "M. S. Gibin",
+    "V. S. Zanuto",
+    2
+   ],
+   [
+    "M. Sandrini",
+    "M. Vigier",
+    2
+   ],
+   [
+    "M. Sandrini",
+    "R. D. Bini",
+    2
+   ],
+   [
+    "M. Vigier",
+    "R. F. Muniz",
+    2
+   ],
+   [
+    "M. Vigier",
+    "R. Valcarenghi",
+    2
+   ],
+   [
+    "M. Vigier",
+    "V. S. Zanuto",
+    2
+   ],
+   [
+    "N. G. C. Astrath",
+    "T. Požar",
+    2
+   ],
+   [
+    "O. A. Capeloto",
+    "V. S. Zanuto",
+    2
+   ],
+   [
+    "R. D. Bini",
+    "R. F. Muniz",
+    2
+   ],
+   [
+    "R. D. Bini",
+    "R. Valcarenghi",
+    2
+   ],
+   [
+    "R. D. Bini",
+    "V. S. Zanuto",
+    2
+   ],
+   [
+    "V. G. Camargo",
+    "V. S. Zanuto",
+    2
+   ]
   ]
  }
 }
