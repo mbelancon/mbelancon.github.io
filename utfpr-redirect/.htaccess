@@ -1,0 +1,2 @@
+# Redireciona qualquer endereço desta pasta para o site no GitHub Pages (ignorado se o servidor não for Apache)
+Redirect 302 /mbelancon https://mbelancon.github.io/

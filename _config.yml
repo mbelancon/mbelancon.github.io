@@ -13,6 +13,7 @@ exclude:
   - CONTEXTO.md
   - CLAUDE.md
   - scripts
+  - utfpr-redirect
 defaults:
   - scope: {path: "", type: posts}
     values: {layout: post}

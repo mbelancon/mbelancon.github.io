@@ -16,5 +16,5 @@ Regras de trabalho. O estado e a estrutura do site estão no `CONTEXTO.md`: leia
 - Branch de trabalho, PR para `main`; o Marcos revisa e faz o merge.
 - `CONTEXTO.md` tem cópias iguais na raiz do repositório e na pasta do projeto; ao mudar uma, atualize a outra.
 - Ao fim de uma sessão em que algo mudou, proponha as alterações no `CONTEXTO.md` como diff curto.
-- Publicação na UTFPR: o site também fica em https://pb.utfpr.edu.br/mbelancon. Depois de um merge em `main`, lembre o Marcos de reenviar
-  (artefato `site-utfpr` do workflow + `python scripts/enviar_ftp.py _site`, do PC na rede do campus). Nunca peça nem grave a senha do FTP.
+- UTFPR: https://pb.utfpr.edu.br/mbelancon só redireciona para o GitHub Pages; não precisa reenviar nada após mudanças no site.
+  Só mexer no servidor se o redirecionamento mudar (`utfpr-redirect/`, `scripts/enviar_ftp.py`). Nunca peça nem grave a senha do FTP.
