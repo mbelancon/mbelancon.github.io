@@ -20,6 +20,9 @@ pelo GitHub Pages. Atrativo para estudantes e funcional para ele como pesquisado
 - Layouts do blog em `_layouts/` (`base`, `post`) e `_includes/`; estilos em `assets/blog.css`, que repete
   as cores do `index.html` (mudar nos dois); `assets/blog.js` faz a troca PT/EN (mesma preferência salva) e o player
 - `_config.yml` exclui `README.md`, `CONTEXTO.md` e `CLAUDE.md` da publicação
+- Espelho na UTFPR: `.github/workflows/utfpr-ftp.yml` gera o Jekyll e envia o `_site` por FTP(S) a `ftp.pb.utfpr.edu.br`
+  a cada push no `main` e após a atualização mensal do OpenAlex. Senha no secret `FTP_PASSWORD`; URL, subcaminho, pasta
+  e protocolo em variáveis do repositório (`SITE_URL`, `SITE_BASEURL`, `FTP_DIR`, `FTP_PROTOCOL`)
 - Testar localmente: `jekyll build` (Jekyll 3.10, a versão do GitHub Pages) e conferir que o `index.html` gerado é idêntico
 
 ## Decisões de conteúdo

@@ -1,0 +1,78 @@
+name: Publicar no servidor da UTFPR (FTP)
+
+# Gera o site com Jekyll e envia o _site ao servidor do campus.
+# O GitHub Pages continua funcionando em paralelo (fonte única: este repositório).
+#
+# Configuração em Settings → Secrets and variables → Actions:
+#   Secrets:   FTP_PASSWORD   (senha; nunca vai para o repositório)
+#   Variables: FTP_SERVER     (padrão: ftp.pb.utfpr.edu.br)
+#              FTP_USERNAME   (padrão: mbelancon)
+#              FTP_PROTOCOL   (ftps, ftp ou ftps-legacy; padrão: ftps)
+#              FTP_DIR        (pasta remota, ex.: public_html/; padrão: ./)
+#              SITE_URL       (URL pública do campus, https://pb.utfpr.edu.br)
+#              SITE_BASEURL   (subcaminho; padrão /mbelancon)
+
+on:
+  push:
+    branches: [main]
+  workflow_run:
+    # o commit do OpenAlex feito pelo GITHUB_TOKEN não dispara o "push" acima
+    workflows: ["Atualizar dados do OpenAlex"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: utfpr-ftp
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    env:
+      FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+    steps:
+      - name: Conferir se o secret existe
+        run: |
+          if [ -z "$FTP_PASSWORD" ]; then
+            echo "::warning::Secret FTP_PASSWORD não configurado; nada enviado."
+            echo "SKIP=1" >> "$GITHUB_ENV"
+          fi
+
+      - uses: actions/checkout@v4
+        if: env.SKIP != '1'
+        with:
+          ref: main
+
+      - uses: ruby/setup-ruby@v1
+        if: env.SKIP != '1'
+        with:
+          ruby-version: "3.2"
+
+      - name: Instalar Jekyll 3.10 (versão do GitHub Pages)
+        if: env.SKIP != '1'
+        run: gem install jekyll -v 3.10.0 kramdown-parser-gfm webrick --no-document
+
+      - name: Gerar o site
+        if: env.SKIP != '1'
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
+          SITE_BASEURL: ${{ vars.SITE_BASEURL }}
+        run: |
+          printf 'url: "%s"\nbaseurl: "%s"\n' "${SITE_URL:-https://pb.utfpr.edu.br}" "${SITE_BASEURL:-/mbelancon}" > _config_utfpr.yml
+          jekyll _3.10.0_ build --config _config.yml,_config_utfpr.yml
+          test -f _site/index.html
+
+      - name: Enviar por FTP
+        if: env.SKIP != '1'
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ vars.FTP_SERVER || 'ftp.pb.utfpr.edu.br' }}
+          username: ${{ vars.FTP_USERNAME || 'mbelancon' }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ${{ vars.FTP_PROTOCOL || 'ftps' }}
+          local-dir: ./_site/
+          server-dir: ${{ vars.FTP_DIR || './' }}
