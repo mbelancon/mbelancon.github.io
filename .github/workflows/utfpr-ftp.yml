@@ -9,8 +9,8 @@ name: Publicar no servidor da UTFPR (FTP)
 #              FTP_USERNAME   (padrão: mbelancon)
 #              FTP_PROTOCOL   (ftps, ftp ou ftps-legacy; padrão: ftps)
 #              FTP_DIR        (pasta remota, ex.: public_html/; padrão: ./)
-#              SITE_URL       (URL pública do campus, ex.: https://www.pb.utfpr.edu.br)
-#              SITE_BASEURL   (subcaminho, ex.: /~mbelancon; vazio se o site fica na raiz)
+#              SITE_URL       (URL pública do campus, https://pb.utfpr.edu.br)
+#              SITE_BASEURL   (subcaminho; padrão /mbelancon)
 
 on:
   push:
@@ -62,7 +62,7 @@ jobs:
           SITE_URL: ${{ vars.SITE_URL }}
           SITE_BASEURL: ${{ vars.SITE_BASEURL }}
         run: |
-          printf 'url: "%s"\nbaseurl: "%s"\n' "${SITE_URL:-https://mbelancon.github.io}" "$SITE_BASEURL" > _config_utfpr.yml
+          printf 'url: "%s"\nbaseurl: "%s"\n' "${SITE_URL:-https://pb.utfpr.edu.br}" "${SITE_BASEURL-/mbelancon}" > _config_utfpr.yml
           jekyll _3.10.0_ build --config _config.yml,_config_utfpr.yml
           test -f _site/index.html
 
