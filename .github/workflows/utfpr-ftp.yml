@@ -35,29 +35,18 @@ jobs:
     env:
       FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
     steps:
-      - name: Conferir se o secret existe
-        run: |
-          if [ -z "$FTP_PASSWORD" ]; then
-            echo "::warning::Secret FTP_PASSWORD não configurado; nada enviado."
-            echo "SKIP=1" >> "$GITHUB_ENV"
-          fi
-
       - uses: actions/checkout@v4
-        if: env.SKIP != '1'
         with:
           ref: main
 
       - uses: ruby/setup-ruby@v1
-        if: env.SKIP != '1'
         with:
           ruby-version: "3.2"
 
       - name: Instalar Jekyll 3.10 (versão do GitHub Pages)
-        if: env.SKIP != '1'
         run: gem install 'jekyll:3.10.0' kramdown-parser-gfm webrick --no-document
 
       - name: Gerar o site
-        if: env.SKIP != '1'
         env:
           SITE_URL: ${{ vars.SITE_URL }}
           SITE_BASEURL: ${{ vars.SITE_BASEURL }}
@@ -66,8 +55,17 @@ jobs:
           jekyll _3.10.0_ build --config _config.yml,_config_utfpr.yml
           test -f _site/index.html
 
+      # Cópia do site pronta para subir à mão (FileZilla) se o FTP não alcançar o servidor
+      - name: Guardar o site gerado como arquivo para download
+        uses: actions/upload-artifact@v4
+        with:
+          name: site-utfpr
+          path: _site/
+          retention-days: 30
+
       - name: Enviar por FTP
-        if: env.SKIP != '1'
+        if: env.FTP_PASSWORD != ''
+        continue-on-error: true
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
           server: ${{ vars.FTP_SERVER || 'ftp.pb.utfpr.edu.br' }}
