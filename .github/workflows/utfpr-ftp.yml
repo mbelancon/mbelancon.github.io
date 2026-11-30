@@ -62,7 +62,7 @@ jobs:
           SITE_URL: ${{ vars.SITE_URL }}
           SITE_BASEURL: ${{ vars.SITE_BASEURL }}
         run: |
-          printf 'url: "%s"\nbaseurl: "%s"\n' "${SITE_URL:-https://pb.utfpr.edu.br}" "${SITE_BASEURL-/mbelancon}" > _config_utfpr.yml
+          printf 'url: "%s"\nbaseurl: "%s"\n' "${SITE_URL:-https://pb.utfpr.edu.br}" "${SITE_BASEURL:-/mbelancon}" > _config_utfpr.yml
           jekyll _3.10.0_ build --config _config.yml,_config_utfpr.yml
           test -f _site/index.html
 
