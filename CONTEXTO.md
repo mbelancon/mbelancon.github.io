@@ -19,12 +19,12 @@ pelo GitHub Pages. Atrativo para estudantes e funcional para ele como pesquisado
 - Modelo de post: `_modelo-post.md` (não é publicado); tags e nomes PT/EN em `_data/tags.yml`
 - Layouts do blog em `_layouts/` (`base`, `post`) e `_includes/`; estilos em `assets/blog.css`, que repete
   as cores do `index.html` (mudar nos dois); `assets/blog.js` faz a troca PT/EN (mesma preferência salva) e o player
-- `_config.yml` exclui `README.md`, `CONTEXTO.md` e `CLAUDE.md` da publicação
-- Espelho na UTFPR (https://pb.utfpr.edu.br/mbelancon, FTP `ftp.pb.utfpr.edu.br`, usuário `mbelancon`): o workflow
-  `.github/workflows/utfpr-ftp.yml` gera o `_site` com baseurl `/mbelancon` e o guarda como artefato `site-utfpr`.
-  O FTP do campus só responde dentro da rede da UTFPR (o envio do GitHub dá timeout), então o envio é local, do PC no campus:
-  baixar o artefato, extrair em `_site` e rodar `python scripts/enviar_ftp.py _site` (a senha é pedida no terminal, nunca no chat/repo).
-  Feito pela primeira vez em 2026-11-30. Depois de mudanças no site (ou da atualização mensal do OpenAlex), reenviar
+- `_config.yml` exclui `README.md`, `CONTEXTO.md`, `CLAUDE.md`, `scripts` e `utfpr-redirect` da publicação
+- UTFPR: https://pb.utfpr.edu.br/mbelancon só redireciona para https://mbelancon.github.io (não é espelho, então não precisa
+  atualizar o servidor a cada mudança). Os arquivos do redirecionamento estão em `utfpr-redirect/` (`index.html` com meta refresh e
+  `.htaccess`), enviados uma vez por FTP (`ftp.pb.utfpr.edu.br`, usuário `mbelancon`; só responde na rede do campus) com
+  `python scripts/enviar_ftp.py utfpr-redirect` (senha pedida no terminal, nunca no chat/repo). Havia um espelho completo
+  em 2026-11-30, substituído pelo redirecionamento
 - Testar localmente: `jekyll build` (Jekyll 3.10, a versão do GitHub Pages) e conferir que o `index.html` gerado é idêntico
 
 ## Decisões de conteúdo
