@@ -8,3 +8,4 @@ fototermica:        {pt: "Fototérmica",             en: "Photothermal"}
 instrumentacao:     {pt: "Instrumentação",          en: "Instrumentation"}
 fisica-geral:       {pt: "Física Geral",            en: "General Physics"}
 para-estudantes:    {pt: "Para estudantes",         en: "For students"}
+clima:              {pt: "Clima",                   en: "Climate"}
