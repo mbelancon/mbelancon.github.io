@@ -38,6 +38,7 @@ pelo GitHub Pages. Atrativo para estudantes e funcional para ele como pesquisado
 - Divulgação: Lógica Eco (vídeo + link Ecologic), palestras como cartões; projeto 2050 não aparece
 - Blog: vídeos no YouTube (player carrega ao clicar, youtube-nocookie), post curto (150–300 palavras) com
   resumo PT/EN e "Para saber mais"; vídeo em português com legenda em inglês. Primeiro post: Lógica Eco
+- Post `/blog/fukushima-2017/` reúne o vídeo curto de 2026 (no topo) e o de 2017; atualizar o mesmo post, não criar outro
 - Patente BR20202501483 citada sem listar o projeto Biometria Neonatal entre os projetos
 - Ensino: guia de boas práticas para exercícios de Física Geral I (manchete que abre o conteúdo)
 
